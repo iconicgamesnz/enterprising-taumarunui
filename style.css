@@ -109,3 +109,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 #committee select {max-width:100%;padding:.7rem}
 .form input,.form textarea,.form select {min-width:0;box-sizing:border-box}
 [hidden]{display:none!important}
+
+/* Navy homepage refresh — scoped to homepage sections and new footer */
+.hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.outline-button{display:inline-block;margin-top:24px;padding:14px 22px;border:1px solid #d9e2ed;border-radius:3px;color:white;text-decoration:none;font-weight:700}
+.homepage-directory{background:#fff}
+.homepage-search{margin:26px 0}.homepage-search label{display:block;font-weight:700;margin-bottom:10px}
+.homepage-search-row{display:flex;gap:12px}.homepage-search-row input{flex:1;min-width:0;padding:15px;border:1px solid #9caebd;border-radius:4px;font:inherit;font-size:16px}.homepage-search-row .button{margin:0;border:0;font:800 15px 'DM Sans',Arial,sans-serif}
+.category-links{display:flex;flex-wrap:wrap;gap:10px}.category-links a{display:inline-block;padding:10px 15px;border:1px solid #ccd5de;border-radius:4px;text-decoration:none;font-weight:700;color:#17324e}.category-links a:hover{background:#edf1f5}
+.parade-section{background:#f7f5ef;border-top:3px solid #c6a46a}.parade-date{font-size:19px;font-weight:800;color:#17324e}
+.eti-footer{background:#0b2037;color:#e5edf4;padding:34px 0 20px}.eti-footer-top{display:flex;justify-content:space-between;gap:30px;align-items:start}.eti-footer-name{font:800 19px Manrope,Arial,sans-serif;color:white}.eti-footer p{margin:8px 0;color:#c0ccda}.eti-footer-links{display:flex;flex-wrap:wrap;gap:12px 22px;max-width:560px}.eti-footer-links a,.eti-footer-bottom a{color:#e5edf4;text-decoration:none;margin:0}.eti-footer a:hover{text-decoration:underline;color:#e8c78b}.eti-footer-bottom{border-top:1px solid #3c5268;margin-top:26px;padding-top:16px;display:flex;justify-content:space-between;gap:20px;align-items:center}.eti-footer-bottom a{color:#e8c78b;font-weight:700}
+@media(max-width:760px){.homepage-search-row,.eti-footer-top{flex-direction:column}.homepage-search-row .button{width:100%;text-align:center}.eti-footer-links{gap:13px 20px}.eti-footer-bottom{align-items:flex-start}.hero-actions{gap:8px}}
